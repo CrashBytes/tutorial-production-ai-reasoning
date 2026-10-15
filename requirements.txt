@@ -1,7 +1,7 @@
-anthropic>=1.11.0
-fastapi>=0.142.2
+anthropic>=1.14.0
+fastapi>=0.143.2
 uvicorn[standard]>=0.54.0
-pydantic>=2.13.5
+pydantic>=2.14.1
 python-dotenv>=1.2.4
 prometheus-client>=0.26.0
 structlog>=26.1.0
